@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdalla Shaker, satellite operations engineer</title>
+<meta name="description" content="Abdalla Shaker is a satellite operations and mission systems engineer at the Egyptian Space Agency who also researches space weather.">
+<meta property="og:title" content="Abdalla Shaker, satellite operations engineer">
+<meta property="og:description" content="Satellite operations at the Egyptian Space Agency, and space weather research.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f2f6f6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="home" href="#main">Abdalla Shaker</a>
+  <nav aria-label="Main">
+    <a href="#missions">Missions</a>
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <div class="intro">
+      <h1>I operate satellites and study the space weather around them.</h1>
+      <p>I’m Abdalla Shaker, a satellite operations and mission systems engineer at the Egyptian Space Agency in Cairo.</p>
+      <div class="actions">
+        <a class="button" href="mailto:Abdallah_Shaker@outlook.com">Email me</a>
+        <a class="link" href="https://www.linkedin.com/in/abdalla-shaker-2705b890/">LinkedIn profile</a>
+      </div>
+    </div>
+
+    <figure class="demo">
+      <svg viewBox="0 0 640 520" role="img" aria-labelledby="sceneTitle">
+        <title id="sceneTitle">A satellite signal crosses the ionosphere to a receiver on Earth. The delay makes the satellite seem farther away than it is.</title>
+        <defs>
+          <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c7f5a"/><stop offset="1" stop-color="#1c6547"/></linearGradient>
+          <filter id="soft" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="16"/></filter>
+          <g id="sat"><rect x="-9" y="-11" width="18" height="22"/><rect x="-42" y="-7" width="28" height="14"/><rect x="14" y="-7" width="28" height="14"/><path d="M-14 0H14" stroke="currentColor" stroke-width="3"/></g>
+        </defs>
+        <rect width="640" height="520" fill="#0d4059"/>
+        <circle id="layer" cx="320" cy="1480" r="1200" fill="none" stroke="#e6c592" stroke-width="54" opacity=".4" filter="url(#soft)"/>
+        <circle cx="320" cy="1480" r="1060" fill="url(#earth)"/>
+        <path d="M241 420L420 215" stroke="#f2f6f6" stroke-width="2.5"/>
+        <path id="extra" d="M420 215L444 188" stroke="#e6c592" stroke-width="2.5" stroke-dasharray="5 5"/>
+        <use id="ghost" href="#sat" transform="translate(444 188) rotate(41)" fill="none" stroke="#e6c592" stroke-width="2" color="#e6c592"/>
+        <use href="#sat" transform="translate(420 215) rotate(41)" fill="#f2f6f6" color="#f2f6f6"/>
+        <path d="M229 424h24l-7-16h-10z" fill="#f2f6f6"/>
+        <g class="labels"><text x="34" y="402">Ionosphere</text><text x="270" y="456">Receiver</text><text x="366" y="222" text-anchor="end">Real position</text><text id="ghostLabel" x="444" y="140" text-anchor="middle" class="warm">Apparent position</text></g>
+      </svg>
+      <figcaption>
+        <p class="result"><output id="error" for="tec">6.5 m</output> <span>of extra distance on a GPS signal, <span id="state">on an ordinary day</span></span></p>
+        <label id="control" hidden>Electrons in the ionosphere
+          <input id="tec" type="range" min="5" max="150" step="1" value="40">
+          <span class="ends"><span>Quiet night</span><span>Solar storm</span></span>
+        </label>
+        <p class="note">Approximate delay for a single-frequency L1 signal from directly overhead. The drawing exaggerates it.</p>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="missions" class="missions">
+    <div class="wrap">
+      <h2>Missions I’ve worked on</h2>
+      <article class="lead">
+        <h3>SPNEX</h3>
+        <div>
+          <p class="what">A 6U nanosatellite that measures plasma in the ionosphere.</p>
+          <p>I designed, manufactured and tested its dual Langmuir probes. I then helped integrate and test the payload before launch, supported its first operations in orbit and analyzed the probe data.</p>
+        </div>
+      </article>
+      <article>
+        <h3>MisrSat-2</h3>
+        <div>
+          <p class="what">An Earth observation satellite.</p>
+          <p>I prepare and send its daily working plans, run telemetry and beacon operations, review satellite health and handle the images it returns.</p>
+        </div>
+      </article>
+      <article>
+        <h3>ClimCam</h3>
+        <div>
+          <p class="what">A climate camera on the International Space Station, developed by Egypt, Kenya and Uganda.</p>
+          <p>I supported mission and space environment analysis, and payload testing.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="research" class="research wrap">
+    <div class="research-intro">
+      <h2>Space weather research</h2>
+      <p>Solar storms disturb the ionosphere, which affects satellites and navigation signals. I study this over Egypt, North-East Africa and the Mediterranean using GNSS stations and satellite data.</p>
+      <p>In 2025 I was a SCOSTEP Visiting Scholar at the Leibniz Institute of Atmospheric Physics in Germany, working on upper-atmosphere modelling.</p>
+    </div>
+    <div class="papers">
+      <h3>Journal paper</h3>
+      <ul>
+        <li><a href="https://doi.org/10.1016/j.asr.2024.07.009">Validation of the IRI-2020 model for the topside-plasmasphere using GNSS TEC measurements</a> <span>Co-author. Advances in Space Research, 2024</span></li>
+      </ul>
+      <h3>Conference contributions</h3>
+      <ul>
+        <li>The Effects of the May 2024 Superstorm Over the North-East Africa Sector <span>European Space Weather Week, Coimbra, 2024</span></li>
+        <li>A Comparison of EGIM and IRI-2020 Model Over North-East Africa Under Different Ionospheric Conditions <span>COSPAR Scientific Assembly, Busan, 2024</span></li>
+        <li><a href="https://doi.org/10.13140/RG.2.2.21358.18242">Performance Evaluation of a Dense GNSS Reference Station Network for Monitoring TIDs over Egypt</a> <span>Co-author. AGU Annual Meeting, 2023</span></li>
+        <li><a href="https://doi.org/10.13140/RG.2.2.26391.34729">Investigating the Ionospheric Response to April 2023 Geomagnetic Storm Over Egypt Using Ground and Space-Based GNSS-TEC</a> <span>Co-author. European Space Weather Week, Toulouse, 2023</span></li>
+        <li>Bridging the Gap: Advancing Space Weather Services for Aviation in Egypt <span>UN/Finland GNSS Workshop, Helsinki, 2023</span></li>
+        <li>Changes in TEC Associated with Earthquakes (M&gt;5) over the Mediterranean Region <span>International Astronautical Congress, Paris, 2022</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience" class="experience">
+    <div class="wrap">
+      <h2>Experience and education</h2>
+      <dl>
+        <div><dt>2020 to now</dt><dd><strong>SpaceTech Engineer</strong> Egyptian Space Agency, Cairo</dd></div>
+        <div><dt>2025</dt><dd><strong>Visiting Researcher</strong> Leibniz Institute of Atmospheric Physics, Germany</dd></div>
+        <div><dt>2022</dt><dd><strong>M.Sc. Astrophysics and Space Science</strong> Helwan University. Thesis on ionospheric irregularities and scintillation, using Swarm satellite data</dd></div>
+        <div><dt>2015 to 2020</dt><dd><strong>Research Assistant, part-time</strong> Space Weather Monitoring Center, Capital University</dd></div>
+        <div><dt>2015 to 2020</dt><dd><strong>Teaching Assistant, part-time</strong> EAEAT, German University in Cairo and Helwan University</dd></div>
+        <div><dt>2015</dt><dd><strong>B.Sc. Space Physics</strong> Helwan University</dd></div>
+      </dl>
+      <p class="awards"><strong>Awards.</strong> SCOSTEP Visiting Scholar Award, 2025. Best Project Award at the IRI Workshop, Korea Astronomy and Space Science Institute, 2023.</p>
+    </div>
+  </section>
+
+  <section class="skills wrap">
+    <h2>What I work with</h2>
+    <div class="skill-grid">
+      <div><h3>Operations</h3><p>Telemetry and telecommand, daily mission plans, payload commissioning, anomaly analysis</p></div>
+      <div><h3>Mission engineering</h3><p>STK, SPENVIS, SPIS, orbit analysis, payload integration and testing, radiation and plasma environments</p></div>
+      <div><h3>Software</h3><p>Python, MATLAB, C++, Linux, shell scripting, Git</p></div>
+      <div><h3>Languages</h3><p>Arabic (native), English (professional), German and French (beginner)</p></div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Working on a mission or a space weather question?</h2>
+    <p><a href="mailto:Abdallah_Shaker@outlook.com">Abdallah_Shaker@outlook.com</a></p>
+    <p><a href="https://www.linkedin.com/in/abdalla-shaker-2705b890/">LinkedIn profile</a></p>
+  </div>
+</footer>
+<script src="signal.js" defer></script>
+</body>
+</html>

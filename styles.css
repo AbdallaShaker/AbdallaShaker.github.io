@@ -1,0 +1,108 @@
+/* Sea, delta, desert and haze: Egypt as seen from orbit. */
+:root {
+  --haze: #f2f6f6;
+  --ink: #0c2a3a;
+  --ink-soft: #46606d;
+  --sea: #0d4059;
+  --sea-text: #d3e4ea;
+  --delta: #1c6547;
+  --delta-dark: #134a33;
+  --desert: #e6c592;
+  --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section: clamp(4rem, 9vw, 7.5rem);
+  --columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  --gap: clamp(2rem, 5vw, 5rem);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { overflow-x: clip; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; overflow-x: clip; background: var(--haze); color: var(--ink); font: 400 1.0625rem/1.6 var(--font); }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3 { min-width: 0; overflow-wrap: break-word; text-wrap: balance; line-height: 1.08; }
+h1, h2 { font-stretch: 112%; font-weight: 650; letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.9rem, 4vw, 3rem); }
+h3 { font-size: 1.125rem; font-weight: 650; line-height: 1.3; }
+a { color: var(--delta); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:focus-visible, input:focus-visible { outline: 3px solid var(--delta); outline-offset: 3px; }
+.wrap { width: 100%; max-width: 82rem; margin-inline: auto; padding-inline: var(--gutter); }
+.skip { position: absolute; left: 1rem; top: -4rem; padding: 0.75rem 1rem; background: var(--ink); color: var(--haze); z-index: 2; }
+.skip:focus { top: 1rem; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; column-gap: 2rem; padding-block: 0.75rem; }
+.top a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--ink); text-decoration: none; }
+.top nav { display: flex; gap: 1.5rem; }
+.home { font-weight: 650; }
+
+.hero { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); padding-block: 1.5rem var(--section); }
+.intro { padding-top: clamp(1rem, 5vh, 4rem); }
+h1 { font-size: clamp(2.35rem, 4.6vw, 4.1rem); }
+.intro p { margin-top: 1.5rem; max-width: 34ch; font-size: 1.25rem; line-height: 1.5; color: var(--ink-soft); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.75rem; margin-top: 2rem; }
+.button { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.5rem; background: var(--delta); color: var(--haze); border-radius: 4px; font-weight: 600; text-decoration: none; transition: background-color 150ms ease-out; }
+.link { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
+
+.demo svg { display: block; width: 100%; height: auto; }
+.labels { fill: var(--haze); font: 500 19px var(--font); }
+.labels .warm { fill: var(--desert); }
+.result { display: flex; min-height: 2.9em; align-items: baseline; gap: 0.9rem; margin-top: 1rem; line-height: 1.35; }
+.result output { flex: none; min-width: 2.9em; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 650; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; line-height: 1; }
+#control { display: block; margin-top: 0.9rem; font-weight: 600; }
+#control[hidden] { display: none; }
+#tec { display: block; width: 100%; height: 2.75rem; margin: 0; accent-color: var(--delta); cursor: pointer; }
+.ends { display: flex; justify-content: space-between; font-size: 0.9375rem; font-weight: 400; }
+#tec:focus-visible { outline-offset: -5px; }
+.note { margin-top: 0.75rem; font-size: 0.875rem; line-height: 1.5; color: var(--ink-soft); }
+
+.missions { background: var(--sea); color: var(--sea-text); padding-block: var(--section); }
+.missions h2, .missions h3 { color: var(--haze); }
+.missions article { display: grid; grid-template-columns: var(--columns); gap: 1rem var(--gap); margin-top: clamp(2.5rem, 5vw, 4rem); }
+.missions h3 { font-size: clamp(1.5rem, 2.6vw, 2.125rem); font-stretch: 112%; letter-spacing: -0.015em; line-height: 1.12; }
+.missions p { max-width: 58ch; }
+.missions .what { margin-bottom: 0.6rem; color: var(--desert); }
+.missions .lead h3 { font-size: clamp(3rem, 8vw, 6.5rem); line-height: 0.95; letter-spacing: -0.035em; }
+.missions .lead p { font-size: 1.1875rem; }
+
+.research { display: grid; grid-template-columns: var(--columns); gap: 2.5rem var(--gap); padding-block: var(--section); }
+.research-intro p { margin-top: 1.25rem; max-width: 46ch; }
+.papers h3:not(:first-child) { margin-top: 2.5rem; }
+.papers li { margin-top: 1.1rem; max-width: 66ch; line-height: 1.45; }
+.papers span { display: block; margin-top: 0.2rem; font-size: 0.9375rem; color: var(--ink-soft); }
+
+.experience { background: var(--desert); padding-block: var(--section); }
+.experience dl { margin-top: 2.5rem; }
+.experience dl div { display: grid; grid-template-columns: var(--columns); column-gap: var(--gap); padding-block: 0.8rem; }
+.experience dd strong { display: block; font-weight: 650; }
+.awards { margin-top: 2rem; max-width: 66ch; }
+
+.skills { padding-block: var(--section); }
+.skill-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem var(--gap); margin-top: 2.5rem; }
+.skill-grid p { margin-top: 0.35rem; max-width: 46ch; }
+
+footer { background: var(--ink); color: var(--haze); padding-block: var(--section); }
+footer h2 { max-width: 20ch; margin-bottom: 1.75rem; }
+footer a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--desert); font-size: clamp(1.05rem, 2.2vw, 1.375rem); overflow-wrap: anywhere; }
+footer a:focus-visible { outline-color: var(--desert); }
+
+@media (hover: hover) {
+  .button:hover { background: var(--delta-dark); }
+  .top a:hover { text-decoration: underline; }
+}
+@media (max-width: 56rem) {
+  .hero, .research, .missions article { grid-template-columns: minmax(0, 1fr); }
+  .intro { padding-top: 0.5rem; }
+}
+@media (max-width: 34rem) {
+  .top nav { width: 100%; justify-content: space-between; gap: 0.5rem; font-size: clamp(0.875rem, 4.4vw, 1.0625rem); }
+  .labels { font-size: 25px; }
+  .experience dl div, .skill-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .button { transition: none; }
+}
+@media print {
+  .demo, .top nav, .actions { display: none; }
+  .missions, .experience, footer { background: none; color: var(--ink); }
+  .missions h2, .missions h3, .missions .what, footer a { color: var(--ink); }
+}
